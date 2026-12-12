@@ -1,0 +1,550 @@
+{
+  "levels": [
+    "Level 1: Start",
+    "Level 2: Real workflows",
+    "Level 3: Scale out",
+    "QA track: Copilot for test engineers"
+  ],
+  "lessons": [
+    {
+      "id": "m0-0-welcome",
+      "number": "0.0",
+      "title": "Welcome",
+      "module": "Course welcome",
+      "level": "Level 1: Start",
+      "seconds": 21,
+      "youtubeId": "ZRAC8bYXW9A"
+    },
+    {
+      "id": "m1-1-what-copilot-is",
+      "number": "1.1",
+      "title": "What Copilot is in 2026",
+      "module": "M1 First day with Copilot",
+      "level": "Level 1: Start",
+      "seconds": 138,
+      "youtubeId": "x7vUHQcAhWg"
+    },
+    {
+      "id": "m1-2-set-up-copilot",
+      "number": "1.2",
+      "title": "Set up Copilot",
+      "module": "M1 First day with Copilot",
+      "level": "Level 1: Start",
+      "seconds": 221,
+      "youtubeId": "_cKj1sry7HA"
+    },
+    {
+      "id": "m1-3-inline-suggestions",
+      "number": "1.3",
+      "title": "Inline suggestions and next edit suggestions",
+      "module": "M1 First day with Copilot",
+      "level": "Level 1: Start",
+      "seconds": 90,
+      "youtubeId": "l4oK2zlkIzw"
+    },
+    {
+      "id": "m1-4-inline-chat",
+      "number": "1.4",
+      "title": "Inline Chat",
+      "module": "M1 First day with Copilot",
+      "level": "Level 1: Start",
+      "seconds": 84,
+      "youtubeId": "qFVj3MpYC9M"
+    },
+    {
+      "id": "m1-5-ask-about-your-code",
+      "number": "1.5",
+      "title": "Ask Copilot about your code",
+      "module": "M1 First day with Copilot",
+      "level": "Level 1: Start",
+      "seconds": 84,
+      "youtubeId": "xXaaqALpXTk"
+    },
+    {
+      "id": "m1-6-first-agent-task",
+      "number": "1.6",
+      "title": "Your first agent task",
+      "module": "M1 First day with Copilot",
+      "level": "Level 1: Start",
+      "seconds": 86,
+      "youtubeId": "Bt5OU0DcGKo"
+    },
+    {
+      "id": "m2-1-how-an-agent-works",
+      "number": "2.1",
+      "title": "How an agent works",
+      "module": "M2 Working safely with an agent",
+      "level": "Level 1: Start",
+      "seconds": 91,
+      "youtubeId": "HfUJVr87GlI"
+    },
+    {
+      "id": "m2-2-write-an-effective-prompt",
+      "number": "2.2",
+      "title": "Write an effective prompt",
+      "module": "M2 Working safely with an agent",
+      "level": "Level 1: Start",
+      "seconds": 84,
+      "youtubeId": "VrwjM3YWl7s"
+    },
+    {
+      "id": "m2-3-give-the-right-context",
+      "number": "2.3",
+      "title": "Give Copilot the right context",
+      "module": "M2 Working safely with an agent",
+      "level": "Level 1: Start",
+      "seconds": 81,
+      "youtubeId": "WJYPxy68RZ4"
+    },
+    {
+      "id": "m2-4-review-changes-and-recover",
+      "number": "2.4",
+      "title": "Review changes and recover",
+      "module": "M2 Working safely with an agent",
+      "level": "Level 1: Start",
+      "seconds": 86,
+      "youtubeId": "0NzNw8frVDU"
+    },
+    {
+      "id": "m2-5-permissions-and-approvals",
+      "number": "2.5",
+      "title": "Permissions and terminal approvals",
+      "module": "M2 Working safely with an agent",
+      "level": "Level 1: Start",
+      "seconds": 86,
+      "youtubeId": "_p70mqdV5_A"
+    },
+    {
+      "id": "m2-6-sandboxing-and-security",
+      "number": "2.6",
+      "title": "Sandboxing and company security",
+      "module": "M2 Working safely with an agent",
+      "level": "Level 1: Start",
+      "seconds": 92,
+      "youtubeId": "HSPCpj-07dw"
+    },
+    {
+      "id": "m2-7-when-an-agent-goes-wrong",
+      "number": "2.7",
+      "title": "When an agent goes wrong",
+      "module": "M2 Working safely with an agent",
+      "level": "Level 1: Start",
+      "seconds": 86,
+      "youtubeId": "uwCMwOvONfE"
+    },
+    {
+      "id": "m3-1-requirement-to-plan",
+      "number": "3.1",
+      "title": "Requirement to implementation plan",
+      "module": "M3 Build a change and check it",
+      "level": "Level 2: Real workflows",
+      "seconds": 102,
+      "youtubeId": "NEgffjoTlNc"
+    },
+    {
+      "id": "m3-2-implement-plan",
+      "number": "3.2",
+      "title": "Implement an approved plan",
+      "module": "M3 Build a change and check it",
+      "level": "Level 2: Real workflows",
+      "seconds": 94,
+      "youtubeId": "mKm2Rw9JEes"
+    },
+    {
+      "id": "m3-3-verify-in-browser",
+      "number": "3.3",
+      "title": "Verify in the integrated browser",
+      "module": "M3 Build a change and check it",
+      "level": "Level 2: Real workflows",
+      "seconds": 99,
+      "youtubeId": "HjPg6ual94Y"
+    },
+    {
+      "id": "m3-4-generate-tests",
+      "number": "3.4",
+      "title": "Generate and run tests",
+      "module": "M3 Build a change and check it",
+      "level": "Level 2: Real workflows",
+      "seconds": 97,
+      "youtubeId": "OPumXS1APWk"
+    },
+    {
+      "id": "m3-5-review-with-ai",
+      "number": "3.5",
+      "title": "Review your code with AI",
+      "module": "M3 Build a change and check it",
+      "level": "Level 2: Real workflows",
+      "seconds": 85,
+      "youtubeId": "3IflZGY2hO8"
+    },
+    {
+      "id": "m3-6-commit-and-pr",
+      "number": "3.6",
+      "title": "Commit and create a pull request",
+      "module": "M3 Build a change and check it",
+      "level": "Level 2: Real workflows",
+      "seconds": 92,
+      "youtubeId": "WeHN19QuFxA"
+    },
+    {
+      "id": "m4-1-unfamiliar-repo",
+      "number": "4.1",
+      "title": "Understand an unfamiliar repository",
+      "module": "M4 Understand and fix problems",
+      "level": "Level 2: Real workflows",
+      "seconds": 94,
+      "youtubeId": "mtLsi5gz4o4"
+    },
+    {
+      "id": "m4-2-debug-failure",
+      "number": "4.2",
+      "title": "Investigate and debug a failure",
+      "module": "M4 Understand and fix problems",
+      "level": "Level 2: Real workflows",
+      "seconds": 95,
+      "youtubeId": "gECBOq6StRU"
+    },
+    {
+      "id": "m4-3-first-cli-session",
+      "number": "4.3",
+      "title": "Your first Copilot CLI session",
+      "module": "M4 Understand and fix problems",
+      "level": "Level 2: Real workflows",
+      "seconds": 105,
+      "youtubeId": "Y43TggP2AAI"
+    },
+    {
+      "id": "m4-4-continue-across-interfaces",
+      "number": "4.4",
+      "title": "Continue work across interfaces",
+      "module": "M4 Understand and fix problems",
+      "level": "Level 2: Real workflows",
+      "seconds": 86,
+      "youtubeId": "nbTUmAJ7Q7A"
+    },
+    {
+      "id": "m5-1-model-harness-environment",
+      "number": "5.1",
+      "title": "Model vs harness vs environment",
+      "module": "M5 Models, performance and cost",
+      "level": "Level 2: Real workflows",
+      "seconds": 81,
+      "youtubeId": "lH1MK4Z_Fr4"
+    },
+    {
+      "id": "m5-2-auto-fusion-or-specific",
+      "number": "5.2",
+      "title": "Auto, Fusion or a specific model?",
+      "module": "M5 Models, performance and cost",
+      "level": "Level 2: Real workflows",
+      "seconds": 87,
+      "youtubeId": "rlvTqwOsHXE"
+    },
+    {
+      "id": "m5-3-reasoning-effort-and-credits",
+      "number": "5.3",
+      "title": "Reasoning effort and AI credits",
+      "module": "M5 Models, performance and cost",
+      "level": "Level 2: Real workflows",
+      "seconds": 84,
+      "youtubeId": "g3iZZWK-Fog"
+    },
+    {
+      "id": "m5-4-compare-models-fairly",
+      "number": "5.4",
+      "title": "Compare models fairly",
+      "module": "M5 Models, performance and cost",
+      "level": "Level 2: Real workflows",
+      "seconds": 84,
+      "youtubeId": "p0oOAXtBaLw"
+    },
+    {
+      "id": "m5-5-reduce-token-use",
+      "number": "5.5",
+      "title": "Reduce token use",
+      "module": "M5 Models, performance and cost",
+      "level": "Level 2: Real workflows",
+      "seconds": 93,
+      "youtubeId": "rHgwvy9XjDU"
+    },
+    {
+      "id": "m6-1-the-agents-window",
+      "number": "6.1",
+      "title": "The Agents window",
+      "module": "M6 Working with multiple agents",
+      "level": "Level 3: Scale out",
+      "seconds": 77,
+      "youtubeId": "yABzgz59ziU"
+    },
+    {
+      "id": "m6-2-worktrees-and-isolation",
+      "number": "6.2",
+      "title": "Worktrees and isolation",
+      "module": "M6 Working with multiple agents",
+      "level": "Level 3: Scale out",
+      "seconds": 82,
+      "youtubeId": "YkMpw_X04Dk"
+    },
+    {
+      "id": "m6-3-parallel-agent-sessions",
+      "number": "6.3",
+      "title": "Parallel agent sessions",
+      "module": "M6 Working with multiple agents",
+      "level": "Level 3: Scale out",
+      "seconds": 73,
+      "youtubeId": "gEkWlC2G4EM"
+    },
+    {
+      "id": "m6-4-subagents-and-delegation",
+      "number": "6.4",
+      "title": "Subagents and delegation",
+      "module": "M6 Working with multiple agents",
+      "level": "Level 3: Scale out",
+      "seconds": 78,
+      "youtubeId": "ZlbI65cp93Q"
+    },
+    {
+      "id": "m6-5-integrate-parallel-work",
+      "number": "6.5",
+      "title": "Integrate parallel work",
+      "module": "M6 Working with multiple agents",
+      "level": "Level 3: Scale out",
+      "seconds": 80,
+      "youtubeId": "K3RUqePfpio"
+    },
+    {
+      "id": "m6-6-remote-and-cloud-agents",
+      "number": "6.6",
+      "title": "Remote and cloud agents",
+      "module": "M6 Working with multiple agents",
+      "level": "Level 3: Scale out",
+      "seconds": 88,
+      "youtubeId": "UJdoDUkYspE"
+    },
+    {
+      "id": "m7-1-customization-types",
+      "number": "7.1",
+      "title": "Understand customization types",
+      "module": "M7 Customize Copilot for your team",
+      "level": "Level 3: Scale out",
+      "seconds": 85,
+      "youtubeId": "jURZtslTsaw"
+    },
+    {
+      "id": "m7-2-repository-instructions",
+      "number": "7.2",
+      "title": "Repository instructions",
+      "module": "M7 Customize Copilot for your team",
+      "level": "Level 3: Scale out",
+      "seconds": 88,
+      "youtubeId": "wzOfzqJVBlI"
+    },
+    {
+      "id": "m7-3-prompt-files",
+      "number": "7.3",
+      "title": "Reusable prompt files",
+      "module": "M7 Customize Copilot for your team",
+      "level": "Level 3: Scale out",
+      "seconds": 75,
+      "youtubeId": "nj6M0DWfjLY"
+    },
+    {
+      "id": "m7-4-agent-skills",
+      "number": "7.4",
+      "title": "Agent skills",
+      "module": "M7 Customize Copilot for your team",
+      "level": "Level 3: Scale out",
+      "seconds": 86,
+      "youtubeId": "ajV7bUJQoAA"
+    },
+    {
+      "id": "m7-5-custom-agents",
+      "number": "7.5",
+      "title": "Custom agents",
+      "module": "M7 Customize Copilot for your team",
+      "level": "Level 3: Scale out",
+      "seconds": 78,
+      "youtubeId": "4R23pndMATQ"
+    },
+    {
+      "id": "m7-6-mcp-servers",
+      "number": "7.6",
+      "title": "MCP servers",
+      "module": "M7 Customize Copilot for your team",
+      "level": "Level 3: Scale out",
+      "seconds": 95,
+      "youtubeId": "z528iK1this"
+    },
+    {
+      "id": "m7-7-agent-hooks",
+      "number": "7.7",
+      "title": "Agent hooks (preview)",
+      "module": "M7 Customize Copilot for your team",
+      "level": "Level 3: Scale out",
+      "seconds": 80,
+      "youtubeId": "hmYp2qo1i8w"
+    },
+    {
+      "id": "m7-8-install-plugins",
+      "number": "7.8",
+      "title": "Discover and install plugins",
+      "module": "M7 Customize Copilot for your team",
+      "level": "Level 3: Scale out",
+      "seconds": 76,
+      "youtubeId": "Gd7i7LPWDiU"
+    },
+    {
+      "id": "m7-9-build-a-plugin",
+      "number": "7.9",
+      "title": "Build and distribute a plugin",
+      "module": "M7 Customize Copilot for your team",
+      "level": "Level 3: Scale out",
+      "seconds": 87,
+      "youtubeId": "CDWyvxS4OJU"
+    },
+    {
+      "id": "m8-1-enterprise-policies",
+      "number": "8.1",
+      "title": "Enterprise policies",
+      "module": "M8 Roll out, maintain and measure",
+      "level": "Level 3: Scale out",
+      "seconds": 95,
+      "youtubeId": "EFwm4NI5jAI"
+    },
+    {
+      "id": "m8-2-monitor-usage-and-cost",
+      "number": "8.2",
+      "title": "Monitor usage and cost",
+      "module": "M8 Roll out, maintain and measure",
+      "level": "Level 3: Scale out",
+      "seconds": 86,
+      "youtubeId": "xgqQhZgrp5Q"
+    },
+    {
+      "id": "m8-3-measure-engineering-impact",
+      "number": "8.3",
+      "title": "Measure engineering impact",
+      "module": "M8 Roll out, maintain and measure",
+      "level": "Level 3: Scale out",
+      "seconds": 91,
+      "youtubeId": "He5YFpE3-Ag"
+    },
+    {
+      "id": "m8-4-evaluate-customizations",
+      "number": "8.4",
+      "title": "Evaluate and maintain customizations",
+      "module": "M8 Roll out, maintain and measure",
+      "level": "Level 3: Scale out",
+      "seconds": 84,
+      "youtubeId": "1vHrKOmoi8M"
+    },
+    {
+      "id": "qa1-understand-the-test-estate",
+      "number": "QA1",
+      "title": "Understand the test estate",
+      "module": "QA track",
+      "level": "QA track: Copilot for test engineers",
+      "seconds": 89,
+      "youtubeId": "eTLLVVfcRVU"
+    },
+    {
+      "id": "qa2-requirements-to-test-cases",
+      "number": "QA2",
+      "title": "Requirements to test cases",
+      "module": "QA track",
+      "level": "QA track: Copilot for test engineers",
+      "seconds": 89,
+      "youtubeId": "zODXss3yS3c"
+    },
+    {
+      "id": "qa3-find-coverage-gaps",
+      "number": "QA3",
+      "title": "Find coverage gaps",
+      "module": "QA track",
+      "level": "QA track: Copilot for test engineers",
+      "seconds": 88,
+      "youtubeId": "jw-VHbG6bZ8"
+    },
+    {
+      "id": "qa4-generate-tests-only",
+      "number": "QA4",
+      "title": "Generate tests without changing product code",
+      "module": "QA track",
+      "level": "QA track: Copilot for test engineers",
+      "seconds": 87,
+      "youtubeId": "VppUgMUwvBI"
+    },
+    {
+      "id": "qa5-validate-ai-tests",
+      "number": "QA5",
+      "title": "Validate AI-generated tests",
+      "module": "QA track",
+      "level": "QA track: Copilot for test engineers",
+      "seconds": 93,
+      "youtubeId": "D3MWcHy66zQ"
+    },
+    {
+      "id": "qa6-triage-test-failures",
+      "number": "QA6",
+      "title": "Triage test failures",
+      "module": "QA track",
+      "level": "QA track: Copilot for test engineers",
+      "seconds": 82,
+      "youtubeId": "W_ZGA6hye8A"
+    },
+    {
+      "id": "qa7-exploratory-testing",
+      "number": "QA7",
+      "title": "AI-assisted exploratory testing",
+      "module": "QA track",
+      "level": "QA track: Copilot for test engineers",
+      "seconds": 81,
+      "youtubeId": "qmFIA1F7hfk"
+    },
+    {
+      "id": "qa8-exploration-to-playwright",
+      "number": "QA8",
+      "title": "From exploration to Playwright",
+      "module": "QA track",
+      "level": "QA track: Copilot for test engineers",
+      "seconds": 93,
+      "youtubeId": "7Gq4GE5SEPM"
+    },
+    {
+      "id": "qa9-qa-agent-and-skill",
+      "number": "QA9",
+      "title": "A QA agent and skill",
+      "module": "QA track",
+      "level": "QA track: Copilot for test engineers",
+      "seconds": 84,
+      "youtubeId": "4B41o470d2M"
+    },
+    {
+      "id": "qa10-test-tools-mcp",
+      "number": "QA10",
+      "title": "Connect test tools with MCP",
+      "module": "QA track",
+      "level": "QA track: Copilot for test engineers",
+      "seconds": 76,
+      "youtubeId": "JfgKa_UVNEA"
+    },
+    {
+      "id": "qa11-parallel-test-engineering",
+      "number": "QA11",
+      "title": "Parallel test engineering",
+      "module": "QA track",
+      "level": "QA track: Copilot for test engineers",
+      "seconds": 82,
+      "youtubeId": "W9dIkXAss34"
+    },
+    {
+      "id": "qa12-share-qa-workflow",
+      "number": "QA12",
+      "title": "Share an evidence-producing QA workflow",
+      "module": "QA track",
+      "level": "QA track: Copilot for test engineers",
+      "seconds": 91,
+      "youtubeId": "XyTBkAgB7ew"
+    }
+  ]
+}

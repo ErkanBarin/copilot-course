@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Copilot in VS Code — course</title>
+<style>
+  :root { --bg:#141414; --panel:#1F1F1F; --line:#2B2B2B; --text:#CCCCCC; --strong:#FFFFFF; --muted:#9D9D9D; --accent:#0078D4; --ok:#89D185; --warn:#CCA700; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; display:flex; height:100vh; }
+  aside { width:380px; flex-shrink:0; background:var(--panel); border-right:1px solid var(--line); overflow-y:auto; }
+  header { padding:18px 18px 12px; border-bottom:1px solid var(--line); }
+  header h1 { margin:0 0 4px; font-size:17px; color:var(--strong); }
+  header p { margin:0; color:var(--muted); font-size:12.5px; }
+  .level { border-bottom:1px solid var(--line); }
+  .level > button { all:unset; display:block; width:100%; box-sizing:border-box; padding:12px 18px; cursor:pointer; color:var(--strong); font-weight:600; }
+  .bar { height:4px; background:var(--line); border-radius:2px; margin-top:7px; }
+  .bar > div { height:100%; background:var(--accent); border-radius:2px; }
+  .meta { font-weight:400; color:var(--muted); font-size:12px; margin-top:3px; }
+  .module { padding:8px 18px 4px; font-size:11.5px; font-weight:700; letter-spacing:.03em; color:var(--muted); text-transform:uppercase; }
+  .lesson { all:unset; display:flex; gap:10px; width:100%; box-sizing:border-box; padding:7px 18px 7px 22px; cursor:pointer; align-items:flex-start; }
+  .lesson:hover { background:#2A2D2E; }
+  .lesson.active { background:#04395E; }
+  .lesson .tick { width:16px; flex-shrink:0; color:var(--muted); }
+  .lesson.done .tick { color:var(--ok); }
+  .lesson .t { flex:1; }
+  .lesson .d { color:var(--muted); font-size:12px; white-space:nowrap; }
+  .tag { font-size:10.5px; padding:1px 6px; border-radius:8px; margin-left:6px; border:1px solid var(--warn); color:var(--warn); }
+  .lesson.coming { opacity:.5; cursor:default; }
+  main { flex:1; display:flex; flex-direction:column; min-width:0; }
+  .stage { flex:1; display:flex; align-items:center; justify-content:center; background:#000; position:relative; }
+  #yt { width:100%; aspect-ratio:16/9; max-height:100%; background:#000; } #yt iframe { width:100%; height:100%; border:0; }
+  .info { padding:14px 22px; border-top:1px solid var(--line); background:var(--panel); display:flex; align-items:center; gap:14px; }
+  .info h2 { margin:0; font-size:16px; color:var(--strong); flex:1; }
+  .btn { all:unset; cursor:pointer; padding:7px 14px; border-radius:4px; background:var(--accent); color:#fff; font-size:13px; }
+  .btn.ghost { background:transparent; border:1px solid var(--line); color:var(--text); }
+  .overlay { position:absolute; inset:0; display:none; align-items:center; justify-content:center; background:rgba(0,0,0,.75); flex-direction:column; gap:14px; color:var(--strong); text-align:center; padding:20px; }
+  .overlay.show { display:flex; }
+  .overlay .big { font-size:20px; }
+</style>
+</head>
+<body>
+<aside>
+  <header>
+    <h1>GitHub Copilot in VS Code</h1>
+    <p id="summary"></p>
+  </header>
+  <nav id="toc"></nav>
+</aside>
+<main>
+  <div class="stage">
+    <div id="yt"><div id="ytPlayer"></div></div>
+    <div class="overlay" id="empty"><div class="big">Pick a lesson on the left.</div></div>
+    <div class="overlay" id="resume"><div class="big" id="resumeText"></div><div><button class="btn" id="resumeYes">Continue</button> <button class="btn ghost" id="resumeNo">Start from the beginning</button></div></div>
+    <div class="overlay" id="next"><div class="big" id="nextText"></div><div><button class="btn" id="nextNow">Play now</button> <button class="btn ghost" id="nextCancel">Cancel</button></div></div>
+  </div>
+  <div class="info"><h2 id="title"></h2><button class="btn ghost" id="markDone">Mark as watched</button></div>
+</main>
+<script>
+// Video ids live in lessons.json. A lesson without an id shows "Coming soon".
+const KEY = 'copilot-course-progress-v1';
+const state = JSON.parse(localStorage.getItem(KEY) || '{"done":{},"last":null,"time":{}}');
+const save = () => localStorage.setItem(KEY, JSON.stringify(state));
+let COURSE, playable, current = null, countdown = null, yt = null, ytReady = false, pending = null;
+const mmss = (s) => Math.floor(s / 60) + ':' + String(Math.round(s % 60)).padStart(2, '0');
+const show = (id) => document.getElementById(id).classList.add('show');
+const hide = (id) => document.getElementById(id).classList.remove('show');
+
+function render() {
+  const toc = document.getElementById('toc');
+  toc.innerHTML = '';
+  for (const level of COURSE.levels) {
+    const items = COURSE.lessons.filter((l) => l.level === level);
+    if (!items.length) continue;
+    const done = items.filter((l) => state.done[l.id]).length;
+    const mins = Math.round(items.reduce((n, l) => n + l.seconds, 0) / 60);
+    const box = document.createElement('div');
+    box.className = 'level';
+    box.innerHTML = '<button>' + level + '<div class="meta">' + done + ' of ' + items.length + ' watched · ' + mins + ' min</div><div class="bar"><div style="width:' + (100 * done / items.length) + '%"></div></div></button>';
+    const list = document.createElement('div');
+    let module = '';
+    for (const l of items) {
+      if (l.module !== module) { module = l.module; const m = document.createElement('div'); m.className = 'module'; m.textContent = module; list.appendChild(m); }
+      const b = document.createElement('button');
+      b.className = 'lesson' + (state.done[l.id] ? ' done' : '') + (current && current.id === l.id ? ' active' : '') + (l.youtubeId ? '' : ' coming');
+      b.innerHTML = '<span class="tick">' + (state.done[l.id] ? '✓' : '○') + '</span><span class="t">' + l.number + ' ' + l.title + (l.youtubeId ? '' : '<span class="tag">Coming soon</span>') + '</span><span class="d">' + mmss(l.seconds) + '</span>';
+      if (l.youtubeId) b.onclick = () => open(l, 0, true);
+      list.appendChild(b);
+    }
+    box.firstChild.onclick = () => { list.style.display = list.style.display === 'none' ? '' : 'none'; };
+    box.appendChild(list);
+    toc.appendChild(box);
+  }
+  document.getElementById('summary').textContent = COURSE.lessons.length + ' videos · ' + Object.keys(state.done).length + ' watched · ' + playable.length + ' ready';
+}
+
+function open(lesson, at, play) {
+  hide('next'); hide('resume'); hide('empty');
+  current = lesson; state.last = lesson.id; save();
+  document.getElementById('title').textContent = lesson.number + ' ' + lesson.title;
+  render();
+  if (!ytReady) { pending = [lesson, at, play]; return; }
+  const opts = { videoId: lesson.youtubeId, startSeconds: at || 0 };
+  if (play) yt.loadVideoById(opts); else yt.cueVideoById(opts);
+}
+
+function onState(e) {
+  if (e.data !== YT.PlayerState.ENDED || !current) return;
+  state.done[current.id] = true; state.time[current.id] = 0; save(); render();
+  const next = playable[playable.indexOf(current) + 1];
+  if (!next) return;
+  let n = 8;
+  const tick = () => { document.getElementById('nextText').textContent = 'Next: ' + next.number + ' ' + next.title + ' in ' + n + ' s'; };
+  tick(); show('next');
+  countdown = setInterval(() => { n -= 1; tick(); if (n <= 0) { clearInterval(countdown); open(next, 0, true); } }, 1000);
+}
+
+window.onYouTubeIframeAPIReady = () => {
+  yt = new YT.Player('ytPlayer', {
+    playerVars: { cc_load_policy: 1, rel: 0, modestbranding: 1 },
+    events: { onReady: () => { ytReady = true; if (pending) open(...pending); }, onStateChange: onState },
+  });
+};
+
+setInterval(() => {
+  if (!yt || !ytReady || !current || typeof yt.getCurrentTime !== 'function') return;
+  const t = yt.getCurrentTime(), d = yt.getDuration();
+  if (!t) return;
+  state.time[current.id] = t;
+  if (d && t / d > 0.95) { if (!state.done[current.id]) { state.done[current.id] = true; render(); } }
+  save();
+}, 2000);
+
+document.getElementById('nextNow').onclick = () => { clearInterval(countdown); open(playable[playable.indexOf(current) + 1], 0, true); };
+document.getElementById('nextCancel').onclick = () => { clearInterval(countdown); hide('next'); };
+document.getElementById('markDone').onclick = () => { if (current) { state.done[current.id] = !state.done[current.id]; save(); render(); } };
+
+fetch('lessons.json').then((r) => r.json()).then((data) => {
+  COURSE = data;
+  playable = COURSE.lessons.filter((l) => l.youtubeId);
+  const last = playable.find((l) => l.id === state.last);
+  if (last && !state.done[last.id] && (state.time[last.id] || 0) > 5) {
+    open(last, 0, false);
+    document.getElementById('resumeText').textContent = 'Continue with ' + last.number + ' ' + last.title + ' at ' + mmss(state.time[last.id]) + '?';
+    show('resume');
+    document.getElementById('resumeYes').onclick = () => { hide('resume'); open(last, state.time[last.id], true); };
+    document.getElementById('resumeNo').onclick = () => { hide('resume'); open(last, 0, true); };
+  } else {
+    const first = playable.find((l) => !state.done[l.id]) || playable[0];
+    if (first) open(first, 0, false); else { render(); show('empty'); document.querySelector('#empty .big').textContent = 'Videos are coming soon.'; }
+  }
+  const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; document.head.appendChild(s);
+});
+</script>
+</body>
+</html>
