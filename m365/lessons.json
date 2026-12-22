@@ -1,0 +1,517 @@
+{
+  "levels": [
+    "Module 1: Start with Copilot",
+    "Module 2: Copilot in the apps",
+    "Track T: Turn documents into useful things",
+    "Module 3: Agents",
+    "Module 4: Build your own agent",
+    "Module 5: Copilot Studio",
+    "Module 6: Operate and govern"
+  ],
+  "lessons": [
+    {
+      "id": "m1-1-meet-your-work-copilot",
+      "number": "1.1",
+      "title": "Meet your work Copilot",
+      "module": "Module 1: Start with Copilot",
+      "level": "Module 1: Start with Copilot",
+      "seconds": 188,
+      "youtubeId": "vKYHduheqYM"
+    },
+    {
+      "id": "m1-2-basic-or-premium",
+      "number": "1.2",
+      "title": "Basic or Premium",
+      "module": "Module 1: Start with Copilot",
+      "level": "Module 1: Start with Copilot",
+      "seconds": 199,
+      "youtubeId": "eeKxLdjjg5Q"
+    },
+    {
+      "id": "m1-3-which-sources",
+      "number": "1.3",
+      "title": "Which sources did Copilot use",
+      "module": "Module 1: Start with Copilot",
+      "level": "Module 1: Start with Copilot",
+      "seconds": 171,
+      "youtubeId": "EIybcO9QmEE"
+    },
+    {
+      "id": "m1-4-write-a-good-prompt",
+      "number": "1.4",
+      "title": "Write a good prompt and refine",
+      "module": "Module 1: Start with Copilot",
+      "level": "Module 1: Start with Copilot",
+      "seconds": 161,
+      "youtubeId": "QCq62Ms4cRI"
+    },
+    {
+      "id": "m1-5-upload-a-file",
+      "number": "1.5",
+      "title": "Upload a file and ask",
+      "module": "Module 1: Start with Copilot",
+      "level": "Module 1: Start with Copilot",
+      "seconds": 178,
+      "youtubeId": "Eb3Yg8MxHOc"
+    },
+    {
+      "id": "m1-6-check-before-you-use-it",
+      "number": "1.6",
+      "title": "Check before you use it",
+      "module": "Module 1: Start with Copilot",
+      "level": "Module 1: Start with Copilot",
+      "seconds": 203,
+      "youtubeId": "B8DK4DRKtO8"
+    },
+    {
+      "id": "m1-7-when-copilot-gets-it-wrong",
+      "number": "1.7",
+      "title": "When Copilot gets it wrong",
+      "module": "Module 1: Start with Copilot",
+      "level": "Module 1: Start with Copilot",
+      "seconds": 180,
+      "youtubeId": "1nw7RZK0i9I"
+    },
+    {
+      "id": "m1-8-what-copilot-is-not-for",
+      "number": "1.8",
+      "title": "What Copilot is not for",
+      "module": "Module 1: Start with Copilot",
+      "level": "Module 1: Start with Copilot",
+      "seconds": 189,
+      "youtubeId": "6DFic9u95Zk"
+    },
+    {
+      "id": "m1-9-your-data-and-labels",
+      "number": "1.9",
+      "title": "Your data, labels, what you may paste",
+      "module": "Module 1: Start with Copilot",
+      "level": "Module 1: Start with Copilot",
+      "seconds": 186,
+      "youtubeId": "Qhv7qwHPmTs"
+    },
+    {
+      "id": "m2-1-outlook-long-thread",
+      "number": "2.1",
+      "title": "Outlook: a long thread",
+      "module": "Module 2: Copilot in the apps",
+      "level": "Module 2: Copilot in the apps",
+      "seconds": 183,
+      "youtubeId": "gsZnI3692n0"
+    },
+    {
+      "id": "m2-2-teams-meeting-recap",
+      "number": "2.2",
+      "title": "Teams: the meeting recap",
+      "module": "Module 2: Copilot in the apps",
+      "level": "Module 2: Copilot in the apps",
+      "seconds": 201,
+      "youtubeId": "yYiYU5Q98_8"
+    },
+    {
+      "id": "m2-3-teams-chats",
+      "number": "2.3",
+      "title": "Teams: catch up on chats",
+      "module": "Module 2: Copilot in the apps",
+      "level": "Module 2: Copilot in the apps",
+      "seconds": 166,
+      "youtubeId": "a1n_03Y2Lro"
+    },
+    {
+      "id": "m2-4-word-draft-from-template",
+      "number": "2.4",
+      "title": "Word: draft from a template and files",
+      "module": "Module 2: Copilot in the apps",
+      "level": "Module 2: Copilot in the apps",
+      "seconds": 181,
+      "youtubeId": "pxUAwmOXck0"
+    },
+    {
+      "id": "m2-5-word-rewrite-and-accessibility",
+      "number": "2.5",
+      "title": "Word: rewrite and accessibility",
+      "module": "Module 2: Copilot in the apps",
+      "level": "Module 2: Copilot in the apps",
+      "seconds": 214,
+      "youtubeId": "w0WVxWzarOQ"
+    },
+    {
+      "id": "m2-6-excel-budget-differences",
+      "number": "2.6",
+      "title": "Excel: find the budget differences",
+      "module": "Module 2: Copilot in the apps",
+      "level": "Module 2: Copilot in the apps",
+      "seconds": 190,
+      "youtubeId": "i4mxyDuUm_I"
+    },
+    {
+      "id": "m2-7-excel-chart",
+      "number": "2.7",
+      "title": "Excel: a chart that tells the truth",
+      "module": "Module 2: Copilot in the apps",
+      "level": "Module 2: Copilot in the apps",
+      "seconds": 191,
+      "youtubeId": "XytPOitsxYk"
+    },
+    {
+      "id": "m2-8-powerpoint-briefing",
+      "number": "2.8",
+      "title": "PowerPoint: the management briefing",
+      "module": "Module 2: Copilot in the apps",
+      "level": "Module 2: Copilot in the apps",
+      "seconds": 196,
+      "youtubeId": "rNrCGXBDvRg"
+    },
+    {
+      "id": "m2-9-powerpoint-tidy-and-alt-text",
+      "number": "2.9",
+      "title": "PowerPoint: tidy a deck and add alt text",
+      "module": "Module 2: Copilot in the apps",
+      "level": "Module 2: Copilot in the apps",
+      "seconds": 223,
+      "youtubeId": "TPJjZTy2oXY"
+    },
+    {
+      "id": "m2-10-copilot-search",
+      "number": "2.10",
+      "title": "SharePoint, OneDrive and Copilot Search",
+      "module": "Module 2: Copilot in the apps",
+      "level": "Module 2: Copilot in the apps",
+      "seconds": 199,
+      "youtubeId": "olK6ZEYIdoo"
+    },
+    {
+      "id": "m2-11-work-iq",
+      "number": "2.11",
+      "title": "Work IQ: ask Copilot across your work",
+      "module": "Module 2: Copilot in the apps",
+      "level": "Module 2: Copilot in the apps",
+      "seconds": 235,
+      "youtubeId": "M5LujSX3WJg"
+    },
+    {
+      "id": "m2-12-work-iq-memory",
+      "number": "2.12",
+      "title": "Work IQ memory: what Copilot remembers about you",
+      "module": "Module 2: Copilot in the apps",
+      "level": "Module 2: Copilot in the apps",
+      "seconds": 227,
+      "youtubeId": "qCuHE6Mw9Iw"
+    },
+    {
+      "id": "t1-document-to-quiz",
+      "number": "T.1",
+      "title": "Document to quiz",
+      "module": "Track T: Turn documents into useful things",
+      "level": "Track T: Turn documents into useful things",
+      "seconds": 192,
+      "youtubeId": "apXavRjEQqs"
+    },
+    {
+      "id": "t2-spec-to-checklist",
+      "number": "T.2",
+      "title": "Spec to checklist",
+      "module": "Track T: Turn documents into useful things",
+      "level": "Track T: Turn documents into useful things",
+      "seconds": 203,
+      "youtubeId": "EQZTI8px89w"
+    },
+    {
+      "id": "t3-feedback-by-theme",
+      "number": "T.3",
+      "title": "Feedback by theme",
+      "module": "Track T: Turn documents into useful things",
+      "level": "Track T: Turn documents into useful things",
+      "seconds": 188,
+      "youtubeId": "dexanozz7NM"
+    },
+    {
+      "id": "t4-welcome-checklist",
+      "number": "T.4",
+      "title": "Welcome checklist",
+      "module": "Track T: Turn documents into useful things",
+      "level": "Track T: Turn documents into useful things",
+      "seconds": 202,
+      "youtubeId": "MWi0dKmhCME"
+    },
+    {
+      "id": "t5-compare-supplier-evidence",
+      "number": "T.5",
+      "title": "Compare supplier evidence against requirements",
+      "module": "Track T: Turn documents into useful things",
+      "level": "Track T: Turn documents into useful things",
+      "seconds": 165,
+      "youtubeId": "KbZaNpt1NUg"
+    },
+    {
+      "id": "t6-contract-dates-and-terms",
+      "number": "T.6",
+      "title": "Contract dates and terms",
+      "module": "Track T: Turn documents into useful things",
+      "level": "Track T: Turn documents into useful things",
+      "seconds": 212,
+      "youtubeId": "NnBaOCxgp8U"
+    },
+    {
+      "id": "t7-findings-to-action-table",
+      "number": "T.7",
+      "title": "Findings to action table",
+      "module": "Track T: Turn documents into useful things",
+      "level": "Track T: Turn documents into useful things",
+      "seconds": 206,
+      "youtubeId": "jOI-8aCCSyc"
+    },
+    {
+      "id": "t8-compare-procedure-versions",
+      "number": "T.8",
+      "title": "Compare procedure versions",
+      "module": "Track T: Turn documents into useful things",
+      "level": "Track T: Turn documents into useful things",
+      "seconds": 211,
+      "youtubeId": "ZKkQWI-JmPE"
+    },
+    {
+      "id": "t9-one-message-several-formats",
+      "number": "T.9",
+      "title": "One message, several formats",
+      "module": "Track T: Turn documents into useful things",
+      "level": "Track T: Turn documents into useful things",
+      "seconds": 200,
+      "youtubeId": "0mCsbRDS-b4"
+    },
+    {
+      "id": "t10-prepare-for-a-meeting",
+      "number": "T.10",
+      "title": "Prepare for a meeting",
+      "module": "Track T: Turn documents into useful things",
+      "level": "Track T: Turn documents into useful things",
+      "seconds": 203,
+      "youtubeId": "uulAvguPWzc"
+    },
+    {
+      "id": "t11-deck-to-one-page-memo",
+      "number": "T.11",
+      "title": "Deck to one-page memo",
+      "module": "Track T: Turn documents into useful things",
+      "level": "Track T: Turn documents into useful things",
+      "seconds": 201,
+      "youtubeId": "LzbHpIgPd64"
+    },
+    {
+      "id": "t12-regulation-to-briefing",
+      "number": "T.12",
+      "title": "Regulation to briefing",
+      "module": "Track T: Turn documents into useful things",
+      "level": "Track T: Turn documents into useful things",
+      "seconds": 200,
+      "youtubeId": "cu4ifq3736E"
+    },
+    {
+      "id": "t13-draft-and-translate",
+      "number": "T.13",
+      "title": "Draft and translate",
+      "module": "Track T: Turn documents into useful things",
+      "level": "Track T: Turn documents into useful things",
+      "seconds": 206,
+      "youtubeId": "x8kMfBsKP0g"
+    },
+    {
+      "id": "t14-keep-the-review-in-a-project",
+      "number": "T.14",
+      "title": "Keep the supplier review in a Project",
+      "module": "Track T: Turn documents into useful things",
+      "level": "Track T: Turn documents into useful things",
+      "seconds": 167,
+      "youtubeId": "0jgx3FBTzB4"
+    },
+    {
+      "id": "m3-1-agents-and-plugins",
+      "number": "3.1",
+      "title": "Agents and Plugins",
+      "module": "Module 3: Agents",
+      "level": "Module 3: Agents",
+      "seconds": 235,
+      "youtubeId": "F8Qc0O2rqL0"
+    },
+    {
+      "id": "m3-2-researcher-and-models",
+      "number": "3.2",
+      "title": "Researcher",
+      "module": "Module 3: Agents",
+      "level": "Module 3: Agents",
+      "seconds": 247,
+      "youtubeId": "yf7dLf-RIAM"
+    },
+    {
+      "id": "m3-3-analyst",
+      "number": "3.3",
+      "title": "Analyst",
+      "module": "Module 3: Agents",
+      "level": "Module 3: Agents",
+      "seconds": 213,
+      "youtubeId": "kIOJu90TtXY"
+    },
+    {
+      "id": "m3-4-facilitator",
+      "number": "3.4",
+      "title": "Facilitator",
+      "module": "Module 3: Agents",
+      "level": "Module 3: Agents",
+      "seconds": 219,
+      "youtubeId": "t_wj_sNuEt4"
+    },
+    {
+      "id": "m3-5-planner-agent",
+      "number": "3.5",
+      "title": "Planner Agent",
+      "module": "Module 3: Agents",
+      "level": "Module 3: Agents",
+      "seconds": 231,
+      "youtubeId": "OA59mJX4tII"
+    },
+    {
+      "id": "m3-6-cowork",
+      "number": "3.6",
+      "title": "Cowork",
+      "module": "Module 3: Agents",
+      "level": "Module 3: Agents",
+      "seconds": 224,
+      "youtubeId": "pyl4WohZp9E"
+    },
+    {
+      "id": "m3-7-choose-a-model",
+      "number": "3.7",
+      "title": "Choose a model: Auto, quick or deeper",
+      "module": "Module 3: Agents",
+      "level": "Module 3: Agents",
+      "seconds": 214,
+      "youtubeId": "wrkr5iE3E3I"
+    },
+    {
+      "id": "m4-1-chat-agent-builder-or-studio",
+      "number": "4.1",
+      "title": "Chat, Agent Builder or Studio",
+      "module": "Module 4: Build your own agent",
+      "level": "Module 4: Build your own agent",
+      "seconds": 244,
+      "youtubeId": "LVAiZ5uomUA"
+    },
+    {
+      "id": "m4-2-agent-with-knowledge",
+      "number": "4.2",
+      "title": "Agent with knowledge",
+      "module": "Module 4: Build your own agent",
+      "level": "Module 4: Build your own agent",
+      "seconds": 233,
+      "youtubeId": "qt6j7J9Hb-U"
+    },
+    {
+      "id": "m4-3-instructions-and-tests",
+      "number": "4.3",
+      "title": "Instructions and tests",
+      "module": "Module 4: Build your own agent",
+      "level": "Module 4: Build your own agent",
+      "seconds": 236,
+      "youtubeId": "UJHu6VyA-jA"
+    },
+    {
+      "id": "m4-4-sharing-and-costs",
+      "number": "4.4",
+      "title": "Sharing and costs",
+      "module": "Module 4: Build your own agent",
+      "level": "Module 4: Build your own agent",
+      "seconds": 245,
+      "youtubeId": "vSI-WQSFCls"
+    },
+    {
+      "id": "m4-5-capstone-qa-agent",
+      "number": "4.5",
+      "title": "Capstone: a Q&A agent, end to end",
+      "module": "Module 4: Build your own agent",
+      "level": "Module 4: Build your own agent",
+      "seconds": 253,
+      "youtubeId": "gXuRjYcnQlY"
+    },
+    {
+      "id": "m5-1-harness-budget-environment",
+      "number": "5.1",
+      "title": "Harness, budget, environment",
+      "module": "Module 5: Copilot Studio",
+      "level": "Module 5: Copilot Studio",
+      "seconds": 242,
+      "youtubeId": "EW4JfzLC-mE"
+    },
+    {
+      "id": "m5-2-knowledge-path",
+      "number": "5.2",
+      "title": "Knowledge path",
+      "module": "Module 5: Copilot Studio",
+      "level": "Module 5: Copilot Studio",
+      "seconds": 227,
+      "youtubeId": "xIqKm2FDLoM"
+    },
+    {
+      "id": "m5-3-human-approval",
+      "number": "5.3",
+      "title": "Human approval",
+      "module": "Module 5: Copilot Studio",
+      "level": "Module 5: Copilot Studio",
+      "seconds": 239,
+      "youtubeId": "k85oJqFz5zQ"
+    },
+    {
+      "id": "m5-4-test-as-two-users",
+      "number": "5.4",
+      "title": "Test as two users",
+      "module": "Module 5: Copilot Studio",
+      "level": "Module 5: Copilot Studio",
+      "seconds": 224,
+      "youtubeId": "fEXrexlXZQc"
+    },
+    {
+      "id": "m5-5-publish-to-test-group",
+      "number": "5.5",
+      "title": "Publish to a test group",
+      "module": "Module 5: Copilot Studio",
+      "level": "Module 5: Copilot Studio",
+      "seconds": 228,
+      "youtubeId": "5EvtAUSTxQ8"
+    },
+    {
+      "id": "m5-6-capstone-helpdesk-agent",
+      "number": "5.6",
+      "title": "Capstone: the helpdesk agent",
+      "module": "Module 5: Copilot Studio",
+      "level": "Module 5: Copilot Studio",
+      "seconds": 244,
+      "youtubeId": "bXvGkDj69ww"
+    },
+    {
+      "id": "m6-1-mcp-tools",
+      "number": "6.1",
+      "title": "MCP tools",
+      "module": "Module 6: Operate and govern",
+      "level": "Module 6: Operate and govern",
+      "seconds": 224,
+      "youtubeId": "-JvgJQWR69U"
+    },
+    {
+      "id": "m6-2-environments-and-ci-evals",
+      "number": "6.2",
+      "title": "Environments and CI evals",
+      "module": "Module 6: Operate and govern",
+      "level": "Module 6: Operate and govern",
+      "seconds": 223,
+      "youtubeId": "KTzozNv2d6o"
+    },
+    {
+      "id": "m6-3-admin-view",
+      "number": "6.3",
+      "title": "Admin view",
+      "module": "Module 6: Operate and govern",
+      "level": "Module 6: Operate and govern",
+      "seconds": 232,
+      "youtubeId": "lKZKLjbzOiE"
+    }
+  ]
+}
